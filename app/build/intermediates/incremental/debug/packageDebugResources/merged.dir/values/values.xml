@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>
+            MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTAeFw0wODA0MTUyMzM2NTZaFw0zNTA5MDEyMzM2NTZaMIGUMQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEQMA4GA1UEChMHQW5kcm9pZDEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDEiMCAGCSqGSIb3DQEJARYTYW5kcm9pZEBhbmRyb2lkLmNvbTCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBANbOLggKv+IxTdGNs8/TGFy0PTP6DHThvbbR24kT9ixcOd9W+EaBPWW+wPPKQmsHxajtWjmQwWfna8mZuSeJS48LIgAZlKkpFeVyxW0qMBujb8X8ETrWy550PXjhJTivXPHaUurQ20kpKO2EMjAHQo9zhFO6Mea0aePjrXg6ExhJ8dIcQxGSFPTn1PBYnzGlYG+0dY7cTKRvGHnP2cE4bhxbAfMlko7c78MROUsFo0GWTe5OLRhd04NJJMIIl/eMPKtMK8H+1LkJOzu2bshgkFJMbuRNS3FJ9iNgEeljrDMkpKKxoLNPSWjKcNYDiOxoYUay/PfbVSwEzeoejB0CAwEAAaOB+jCB9zAdBgNVHQ4EFgQUhizIzL9sZGSLGClQAnpOKsIvwiUwgccGA1UdIwSBvzCBvIAUhizIzL9sZGSLGClQAnpOKsIvwiWhgZqkgZcwgZQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRAwDgYDVQQKEwdBbmRyb2lkMRAwDgYDVQQLEwdBbmRyb2lkMRAwDgYDVQQDEwdBbmRyb2lkMSIwIAYJKoZIhvcNAQkBFhNhbmRyb2lkQGFuZHJvaWQuY29tggkA1YW4bH3TTvcwDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQQFAAOCAQEARnNS6LwGk5Cq0NJdr0/hWKeFUshOdMRzLFdYPjtHxFUL1JsYOv3ooiKi4ORzG2iY/cGaVsJAo2dvCBuoFz7C1MdKF+LEhPYI4ydOy7A6jCA/C2BSalTIEhILwyMFflZifHImKbj9Kp0PSCBN7R8IZLnfKbEpMOgF0mYBcMrQhJacSrOaVuBsEagAGMaYEDhLKQyKOkqQbkRKSLDMC6VD8XTL2Bo7jo4GFkI6D4SNlqoP2uaGE8NWJi9Xvs8RFXSARDV+g4Hpk3zDMyHWOI/nPadEaygiTvCwWruNjCsG9L0z/oVrQy16FU4PBioX7S3gB0FdPVjU7bVUg==
+        </item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>
+            MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDAeFw0wODA4MjEyMzEzMzRaFw0zNjAxMDcyMzEzMzRaMHQxCzAJBgNVBAYTAlVTMRMwEQYDVQQIEwpDYWxpZm9ybmlhMRYwFAYDVQQHEw1Nb3VudGFpbiBWaWV3MRQwEgYDVQQKEwtHb29nbGUgSW5jLjEQMA4GA1UECxMHQW5kcm9pZDEQMA4GA1UEAxMHQW5kcm9pZDCCASAwDQYJKoZIhvcNAQEBBQADggENADCCAQgCggEBAKtWLgDYO6IIrgqWbxJOKdoR8qtW0I9Y4sypEwPpt1TTcvZApxsdyxMJZ2JORland2qSGT2y5b+3JKkedxiLDmpHpDsz2WCbdxgxRczfey5YZnTJ4VZbH0xqWVW/8lGmPav5xVwnIiJS6HXk+BVKZF+JcWjAsb/GEuq/eFdpuzSqeYTcfi6idkyugwfYwXFU1+5fZKUaRKYCwkkFQVfcAs1fXA5V+++FGfvjJ/CxURaSxaBvGdGDhfXE28LWuT9ozCl5xw4Yq5OGazvV24mZVSoOO0yZ31j7kYvtwYK6NeADwbSxDdJEqO4k//0zOHKrUiGYXtqw/A0LFFtqoZKFjnkCAQOjgdkwgdYwHQYDVR0OBBYEFMd2jMGMt6mQ4Z5GtAr3lnaO3dtoMIGmBgNVHSMEgZ4wgZuAFMd2jMGMt6mQ4Z5GtAr3lnaO3dtooXikdjB0MQswCQYDVQQGEwJVUzETMBEGA1UECBMKQ2FsaWZvcm5pYTEWMBQGA1UEBxMNTW91bnRhaW4gVmlldzEUMBIGA1UEChMLR29vZ2xlIEluYy4xEDAOBgNVBAsTB0FuZHJvaWQxEDAOBgNVBAMTB0FuZHJvaWSCCQDC4IdGZEowjTAMBgNVHRMEBTADAQH/MA0GCSqGSIb3DQEBBAUAA4IBAQBt+4o9dPP6b2jGE7VJq+eA6bZRNJ+HZHS/B+dYERJBCO4Fr2DBml4NO8hGKn+CNaFiPBSq3eFx7vBJBpVOSaxi+XSQ5ORsBp7+e4kijNB3kz5k/g3UzCB9Mxs/PBnxJ3bPA8N83VIb4L+baSz3VjLbNwdPjz5YlH43MsOPOHN8P3HOpqJZeyGVhx44XI3Q8CFfJfcTP80Yz35WVaAXCAecKQkN89PRG9LxFMy7b1oVIB/gAUMuoR5MYBluv+BjxLAI5em+q0uVYr6Z7B5FarWl5tnMUGRkIQVGLqg5O0gIj3bSRbJXlYgGfsD11y4+lq/7RpHxBEW4kdb
+        </item>
+    </string-array>
+    <color name="ic_launcher_background">#070C16</color>
+    <string name="app_name">RF Toolkit</string>
+    <style name="Theme.RFToolkit" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#FF070C16</item>
+        <item name="android:statusBarColor">#FF070C16</item>
+        <item name="android:navigationBarColor">#FF070C16</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+</resources>
